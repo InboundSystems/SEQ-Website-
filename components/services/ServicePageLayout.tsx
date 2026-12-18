@@ -44,10 +44,10 @@ function QuoteSidebarCard() {
         className="text-lg font-bold text-white"
         style={{ fontFamily: 'var(--font-playfair), Georgia, serif' }}
       >
-        Get a Free Quote
+        Make a Booking
       </h3>
       <p className="text-sm text-white/75">
-        Text Sam for a straight answer on price — no surprises, no obligation.
+        To book, email samhindmarsh@seqlandscaping.net or text 0432 404 881.
       </p>
       <div className="space-y-3">
         <a
@@ -65,13 +65,13 @@ function QuoteSidebarCard() {
           samhindmarsh@seqlandscaping.net
         </a>
       </div>
-      <Link
-        href="/contact"
+      <a
+        href="mailto:samhindmarsh@seqlandscaping.net?subject=Booking%20request"
         className="block w-full text-center px-5 py-3 rounded-full text-sm font-medium text-white transition-all hover:opacity-90"
         style={{ backgroundColor: '#C17F3E' }}
       >
-        Send an Enquiry
-      </Link>
+        Email Sam
+      </a>
     </div>
   );
 }
@@ -151,30 +151,25 @@ function CTABanner({ serviceName }: { serviceName: string }) {
           className="text-2xl sm:text-3xl font-bold text-white mb-3"
           style={{ fontFamily: 'var(--font-playfair), Georgia, serif' }}
         >
-          Get a Free {serviceName} Quote in Brisbane
+          Book {serviceName} in Brisbane
         </h2>
-        <p className="text-sm text-white/85 mb-6">
-          Text Sam on 0432 404 881 for a straight answer on price — no obligation, no surprises.
-        </p>
-        <p className="text-3xl font-bold text-white mb-8">
-          <a href="sms:0432404881" className="hover:opacity-80 transition-opacity">
-            📞 0432 404 881
-          </a>
+        <p className="text-sm text-white/85 mb-8">
+          To make a booking, email samhindmarsh@seqlandscaping.net or text 0432 404 881.
         </p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <a
-            href="sms:0432404881"
+            href="mailto:samhindmarsh@seqlandscaping.net?subject=Booking%20request"
             className="inline-flex items-center px-8 py-3.5 rounded-full text-sm font-medium bg-white transition-all hover:opacity-90"
             style={{ color: '#C17F3E' }}
           >
-            Text Sam Now
+            Email Sam
           </a>
-          <Link
-            href="/contact"
+          <a
+            href="sms:0432404881"
             className="inline-flex items-center px-8 py-3.5 rounded-full text-sm font-medium text-white border-2 border-white/70 hover:bg-white/10 transition-all"
           >
-            Send Us a Message
-          </Link>
+            Text 0432 404 881
+          </a>
         </div>
       </div>
     </section>
@@ -236,7 +231,11 @@ export function ServicePageLayout({
                     />
                   </svg>
                   <p className="mt-6 text-base text-white/80 max-w-xl leading-relaxed">
-                    Text Sam on{' '}
+                    To book, email{' '}
+                    <a href="mailto:samhindmarsh@seqlandscaping.net?subject=Booking%20request" className="font-semibold text-white underline underline-offset-4 decoration-[#C17F3E] break-all">
+                      samhindmarsh@seqlandscaping.net
+                    </a>{' '}
+                    or text{' '}
                     <a href="sms:0432404881" className="font-semibold text-white underline underline-offset-4 decoration-[#C17F3E]">
                       0432 404 881
                     </a>{' '}

@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     template: "%s | SEQ Landscaping and Garden Maintenance",
   },
   description:
-    "Brisbane Southside's trusted lawn mowing and garden maintenance specialists. Servicing Tarragindi, Annerley, Moorooka & all South Brisbane suburbs. Free quotes — text Sam on 0432 404 881.",
+    "Brisbane Southside's trusted lawn mowing and garden maintenance specialists. Servicing Tarragindi, Annerley, Moorooka & all South Brisbane suburbs. To book, email samhindmarsh@seqlandscaping.net or text 0432 404 881.",
   keywords: [
     "landscaping brisbane",
     "lawn mowing brisbane",

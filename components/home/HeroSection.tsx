@@ -55,7 +55,7 @@ export function HeroSection() {
             className="inline-flex items-center px-8 py-4 rounded-full text-base font-medium text-white transition-all hover:opacity-90 hover:scale-105"
             style={{ backgroundColor: '#C17F3E' }}
           >
-            Get a Free Quote
+            Make a Booking
           </Link>
           <Link
             href="/services"

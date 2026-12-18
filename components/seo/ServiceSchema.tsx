@@ -22,7 +22,6 @@ export function ServiceSchema({
       telephone: "0432404881",
       address: {
         "@type": "PostalAddress",
-        streetAddress: "48 Downes St",
         addressLocality: "Tarragindi",
         addressRegion: "QLD",
         postalCode: "4105",

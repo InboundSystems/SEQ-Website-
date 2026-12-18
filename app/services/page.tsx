@@ -27,7 +27,7 @@ const breadcrumbs = [
 export const metadata: Metadata = {
   title: 'Landscaping & Garden Services Brisbane',
   description:
-    'Professional landscaping and garden maintenance services in Brisbane. Lawn mowing, garden maintenance, landscaping design, hedge trimming, mulching, irrigation and more. Text 0432 404 881 for a free quote.',
+    'Professional landscaping and garden maintenance services in Brisbane. Lawn mowing, garden maintenance, landscaping design, hedge trimming, mulching, irrigation and more. Email samhindmarsh@seqlandscaping.net or text 0432 404 881 to book.',
 };
 
 const allServices = [
@@ -142,11 +142,15 @@ export default function ServicesPage() {
               From regular lawn mowing and garden maintenance to complete landscape
               transformations — our experienced team delivers quality results every time.
               Based in Tarragindi, we service all surrounding suburbs with fast response times.
-              Text Sam on{' '}
+              To make a booking, email{' '}
+              <a href="mailto:samhindmarsh@seqlandscaping.net?subject=Booking%20request" className="font-medium hover:underline" style={{ color: '#1C3A2A' }}>
+                samhindmarsh@seqlandscaping.net
+              </a>{' '}
+              or text{' '}
               <a href="sms:0432404881" className="font-medium hover:underline" style={{ color: '#1C3A2A' }}>
                 0432 404 881
-              </a>{' '}
-              for a free, no-obligation quote.
+              </a>
+              .
             </p>
           </FadeIn>
         </div>
@@ -199,10 +203,10 @@ export default function ServicesPage() {
             className="text-2xl sm:text-3xl font-bold text-white mb-3"
             style={{ fontFamily: 'var(--font-playfair), Georgia, serif' }}
           >
-            Ready to Get Started?
+            Ready to Book?
           </h2>
           <p className="text-sm text-white/85 mb-8">
-            Text Sam for a free, no-obligation quote on any of our Brisbane landscaping services.
+            To make a booking, email samhindmarsh@seqlandscaping.net or text 0432 404 881.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
@@ -211,14 +215,14 @@ export default function ServicesPage() {
               style={{ color: '#C17F3E' }}
             >
               <Phone size={16} />
-              Text Sam — 0432 404 881
+              Text 0432 404 881
             </a>
-            <Link
-              href="/contact"
+            <a
+              href="mailto:samhindmarsh@seqlandscaping.net?subject=Booking%20request"
               className="inline-flex items-center px-8 py-3.5 rounded-full text-sm font-medium text-white border-2 border-white/70 hover:bg-white/10 transition-all"
             >
-              Send an Enquiry
-            </Link>
+                Email Sam
+              </a>
           </div>
         </div>
       </section>

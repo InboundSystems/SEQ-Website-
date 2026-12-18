@@ -105,7 +105,7 @@ export function Footer() {
             <ul className="space-y-3">
               <li className="flex items-start gap-3 text-sm text-white/80">
                 <MapPin size={16} className="mt-0.5 flex-shrink-0" style={{ color: '#C17F3E' }} />
-                <span>48 Downes St, Tarragindi QLD 4105</span>
+                <span>Tarragindi, Brisbane QLD 4105</span>
               </li>
               <li className="flex items-center gap-3 text-sm text-white/80">
                 <Phone size={16} className="flex-shrink-0" style={{ color: '#C17F3E' }} />
@@ -132,7 +132,7 @@ export function Footer() {
               className="mt-4 inline-flex items-center px-6 py-2.5 rounded-full text-sm font-medium text-white transition-all hover:opacity-90"
               style={{ backgroundColor: '#C17F3E' }}
             >
-              Get a Free Quote
+              Make a Booking
             </Link>
           </div>
         </div>

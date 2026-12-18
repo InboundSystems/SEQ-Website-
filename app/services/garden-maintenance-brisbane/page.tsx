@@ -12,7 +12,7 @@ import { workFor, workPhoto } from '@/data/workMedia';
 export const metadata: Metadata = {
   title: 'Garden Maintenance Brisbane',
   description:
-    'Reliable garden maintenance in Brisbane — weeding, pruning, edging, fertilising & seasonal clean-ups. Regular contracts available. Text Sam on 0432 404 881 for a free quote.',
+    'Reliable garden maintenance in Brisbane — weeding, pruning, edging, fertilising & seasonal clean-ups. Regular contracts available. Email samhindmarsh@seqlandscaping.net or text 0432 404 881 to book.',
 };
 
 const services = [
@@ -30,7 +30,7 @@ const steps = [
   {
     title: 'Free Quote',
     description:
-      'Text Sam on 0432 404 881 or send an enquiry online. We\'ll assess your garden and confirm pricing before any work begins.',
+      'Email samhindmarsh@seqlandscaping.net or text 0432 404 881. We\'ll assess your garden and confirm pricing before any work begins.',
   },
   {
     title: 'We Come to You',
@@ -55,14 +55,14 @@ const reasons = [
   'Experienced team with a genuine love of gardens',
   'Flexible scheduling — fortnightly, monthly or one-off visits',
   '5-star rated by Brisbane homeowners',
-  'Free, no-obligation quotes — text Sam on 0432 404 881',
+  'To book, email samhindmarsh@seqlandscaping.net or text 0432 404 881',
 ];
 
 const faqs = [
   {
     question: 'How often should I get garden maintenance done in Brisbane?',
     answer:
-      "For most Brisbane Southside homes, fortnightly or monthly garden maintenance keeps gardens healthy and presentable. Brisbane's subtropical climate means faster growth — particularly in summer. We'll recommend the right frequency after assessing your garden. Text Sam on 0432 404 881 for a free quote.",
+      "For most Brisbane Southside homes, fortnightly or monthly garden maintenance keeps gardens healthy and presentable. Brisbane's subtropical climate means faster growth — particularly in summer. We'll recommend the right frequency after assessing your garden. Email samhindmarsh@seqlandscaping.net or text 0432 404 881 to book.",
   },
   {
     question: 'What does a garden maintenance visit include?',
@@ -72,7 +72,7 @@ const faqs = [
   {
     question: 'Do you offer ongoing garden maintenance contracts in Brisbane?',
     answer:
-      'Yes — we offer weekly, fortnightly, and monthly garden maintenance contracts across Brisbane Southside. Ongoing clients receive priority booking and consistent service from our experienced team. Text Sam on 0432 404 881 to discuss a maintenance plan.',
+      'Yes — we offer weekly, fortnightly, and monthly garden maintenance contracts across Brisbane Southside. Ongoing clients receive priority booking and consistent service from our experienced team. Email samhindmarsh@seqlandscaping.net or text 0432 404 881 to discuss a maintenance plan.',
   },
 ];
 

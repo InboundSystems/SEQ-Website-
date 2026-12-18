@@ -12,7 +12,7 @@ import { workFor, workPhoto } from '@/data/workMedia';
 export const metadata: Metadata = {
   title: 'Green Waste Removal Brisbane',
   description:
-    'Fast green waste removal across Brisbane Southside. Garden prunings, branches, lawn clippings and bulk green waste collected and disposed of. Free quotes — text Sam on 0432 404 881.',
+    'Fast green waste removal across Brisbane Southside. Garden prunings, branches, lawn clippings and bulk green waste collected and disposed of. To book, email samhindmarsh@seqlandscaping.net or text 0432 404 881.',
 };
 
 const services = [
@@ -25,7 +25,7 @@ const services = [
 ];
 
 const steps = [
-  { title: 'Free Quote', description: 'Text Sam on 0432 404 881. Tell us the volume and type of green waste and we\'ll provide a fast, fair quote.' },
+  { title: 'Free Quote', description: 'Email samhindmarsh@seqlandscaping.net or text 0432 404 881. Tell us the volume and type of green waste and we\'ll provide a fast, fair quote.' },
   { title: 'Scheduled Collection', description: 'We arrange a convenient time to collect your green waste — often same day or next day for smaller loads.' },
   { title: 'Loading & Removal', description: 'Our team loads and removes all green waste efficiently, leaving your property clean and tidy.' },
   { title: 'Responsible Disposal', description: 'All green waste is taken to approved disposal and recycling facilities — composted or mulched where possible.' },
@@ -37,19 +37,19 @@ const reasons = [
   'Same day or next day collection often available',
   'All green waste responsibly disposed of or recycled',
   '5-star rated by Brisbane homeowners',
-  'Free, no-obligation quotes — text Sam on 0432 404 881',
+  'To book, email samhindmarsh@seqlandscaping.net or text 0432 404 881',
 ];
 
 const faqs = [
   {
     question: 'How much does green waste removal cost in Brisbane?',
     answer:
-      'Green waste removal pricing depends on volume and access, so every job is quoted individually. We provide a free quote based on your specific situation — text Sam on 0432 404 881.',
+      'Green waste removal pricing depends on volume and access, so every job is quoted individually. We provide a free quote based on your specific situation — email samhindmarsh@seqlandscaping.net or text 0432 404 881.',
   },
   {
     question: 'Do you offer same day green waste removal in Brisbane?',
     answer:
-      'Yes — for smaller loads, same day or next day collection is often available across Brisbane Southside. Text Sam on 0432 404 881 to check availability in your area.',
+      'Yes — for smaller loads, same day or next day collection is often available across Brisbane Southside. Email samhindmarsh@seqlandscaping.net or text 0432 404 881 to check availability in your area.',
   },
   {
     question: 'What counts as green waste?',

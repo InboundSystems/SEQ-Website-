@@ -8,16 +8,10 @@ export function LocalBusinessSchema() {
     email: "samhindmarsh@seqlandscaping.net",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "48 Downes St",
       addressLocality: "Tarragindi",
       addressRegion: "QLD",
       postalCode: "4105",
       addressCountry: "AU",
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: -27.5198195,
-      longitude: 153.0372259,
     },
     openingHoursSpecification: [
       {

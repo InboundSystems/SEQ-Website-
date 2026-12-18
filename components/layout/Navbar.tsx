@@ -85,7 +85,7 @@ export function Navbar() {
                 className="hidden md:inline-flex items-center px-5 py-2.5 rounded-full text-sm font-medium text-white transition-all duration-200 hover:opacity-90 hover:scale-105"
                 style={{ backgroundColor: '#C17F3E' }}
               >
-                Get a Free Quote
+                Book Now
               </Link>
               <button
                 onClick={() => setMobileOpen(!mobileOpen)}
@@ -139,7 +139,7 @@ export function Navbar() {
                   className="mt-4 inline-flex items-center px-8 py-3 rounded-full text-base font-medium text-white"
                   style={{ backgroundColor: '#C17F3E' }}
                 >
-                  Get a Free Quote
+                  Book Now
                 </Link>
               </motion.div>
             </div>

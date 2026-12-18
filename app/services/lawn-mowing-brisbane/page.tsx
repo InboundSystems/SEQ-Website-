@@ -12,7 +12,7 @@ import { workFor, workPhoto } from '@/data/workMedia';
 export const metadata: Metadata = {
   title: 'Lawn Mowing Brisbane',
   description:
-    'Professional lawn mowing across Brisbane Southside. Weekly, fortnightly & one-off services available. Crisp edges, the perfect cut, every time. Free quotes — text Sam on 0432 404 881.',
+    'Professional lawn mowing across Brisbane Southside. Weekly, fortnightly & one-off services available. Crisp edges, the perfect cut, every time. To book, email samhindmarsh@seqlandscaping.net or text 0432 404 881.',
 };
 
 const services = [
@@ -28,7 +28,7 @@ const steps = [
   {
     title: 'Free Quote',
     description:
-      'Text Sam on 0432 404 881 or submit an enquiry online. We\'ll confirm the price before we start — no surprises.',
+      'Email samhindmarsh@seqlandscaping.net or text 0432 404 881. We\'ll confirm the price before we start — no surprises.',
   },
   {
     title: 'We Come to You',
@@ -53,14 +53,14 @@ const reasons = [
   'Professional-grade equipment for a superior finish',
   'Flexible scheduling — weekly, fortnightly, monthly or one-off',
   '5-star rated by Brisbane homeowners',
-  'Free, no-obligation quotes — text Sam on 0432 404 881',
+  'To book, email samhindmarsh@seqlandscaping.net or text 0432 404 881',
 ];
 
 const faqs = [
   {
     question: 'How much does lawn mowing cost in Brisbane?',
     answer:
-      'Every lawn is quoted individually. Pricing depends on lawn size, condition, and service frequency. We offer discounted rates for regular contracts. Text Sam on 0432 404 881 for a free, no-obligation quote specific to your property.',
+      'Every lawn is quoted individually. Pricing depends on lawn size, condition, and service frequency. We offer discounted rates for regular contracts. Email samhindmarsh@seqlandscaping.net or text 0432 404 881 to book.',
   },
   {
     question: 'Do you offer regular lawn mowing contracts in Brisbane?',
@@ -70,7 +70,7 @@ const faqs = [
   {
     question: 'Do you service my Brisbane suburb for lawn mowing?',
     answer:
-      'We service all Brisbane Southside suburbs and Greater Brisbane including Tarragindi, Greenslopes, Moorooka, Mount Gravatt, Coorparoo, Holland Park, Annerley, Sunnybank, and many more. Text Sam on 0432 404 881 to confirm your suburb.',
+      'We service all Brisbane Southside suburbs and Greater Brisbane including Tarragindi, Greenslopes, Moorooka, Mount Gravatt, Coorparoo, Holland Park, Annerley, Sunnybank, and many more. Email samhindmarsh@seqlandscaping.net or text 0432 404 881 to confirm your suburb.',
   },
 ];
 

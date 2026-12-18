@@ -57,7 +57,7 @@ export default function GalleryPage() {
         <FadeIn>
           <section style={{ backgroundColor: '#C17F3E' }} className="py-10 px-5 sm:px-8 rounded-2xl text-center mt-14">
             <h2 className="text-2xl font-bold text-white mb-3" style={{ fontFamily: 'var(--font-playfair), Georgia, serif' }}>Like What You See?</h2>
-            <p className="text-white mb-6 text-sm">Get a free quote for your garden — text Sam on 0432 404 881.</p>
+            <p className="text-white mb-6 text-sm">To make a booking, email samhindmarsh@seqlandscaping.net or text 0432 404 881.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
                 href="sms:0432404881"
@@ -66,12 +66,12 @@ export default function GalleryPage() {
               >
                 Text 0432 404 881
               </a>
-              <Link
-                href="/contact"
+              <a
+                href="mailto:samhindmarsh@seqlandscaping.net?subject=Booking%20request"
                 className="inline-block px-8 py-3 rounded-full font-semibold text-sm border-2 border-white text-white transition-opacity hover:opacity-80"
               >
-                Send an Enquiry
-              </Link>
+                Email Sam
+              </a>
             </div>
           </section>
         </FadeIn>

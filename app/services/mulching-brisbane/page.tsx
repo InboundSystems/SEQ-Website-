@@ -12,7 +12,7 @@ import { workFor, workPhoto } from '@/data/workMedia';
 export const metadata: Metadata = {
   title: 'Garden Mulching Brisbane',
   description:
-    'Mulch supply and installation across Brisbane Southside. Suppress weeds, retain moisture & improve garden health. Professional mulching service — free quotes on 0432 404 881.',
+    'Mulch supply and installation across Brisbane Southside. Suppress weeds, retain moisture & improve garden health. Professional mulching service — to book, email samhindmarsh@seqlandscaping.net or text 0432 404 881.',
 };
 
 const services = [
@@ -25,7 +25,7 @@ const services = [
 ];
 
 const steps = [
-  { title: 'Free Quote', description: 'Text Sam on 0432 404 881. We\'ll assess your garden beds and recommend the right mulch type and depth for your conditions.' },
+  { title: 'Free Quote', description: 'Email samhindmarsh@seqlandscaping.net or text 0432 404 881. We\'ll assess your garden beds and recommend the right mulch type and depth for your conditions.' },
   { title: 'Garden Bed Prep', description: 'We remove existing weeds and prepare garden beds before laying mulch for best results.' },
   { title: 'Mulch Supply & Spread', description: 'We source and deliver quality mulch and spread it evenly to the correct depth — 50–75mm for best weed suppression and moisture retention.' },
   { title: 'Clean Finish', description: 'We ensure a neat, clean finish and remove any excess material from paths, lawns, and garden edges.' },
@@ -37,14 +37,14 @@ const reasons = [
   'Right mulch type recommended for your specific garden',
   'Supply and spreading included — fully managed service',
   '5-star rated by Brisbane homeowners',
-  'Free, no-obligation quotes — text Sam on 0432 404 881',
+  'To book, email samhindmarsh@seqlandscaping.net or text 0432 404 881',
 ];
 
 const faqs = [
   {
     question: 'How much does mulching cost in Brisbane?',
     answer:
-      'Mulching pricing depends on the size of your garden beds and the type of mulch, so every job is quoted individually, including supply and spreading. Text Sam on 0432 404 881 for a free quote based on your garden size.',
+      'Mulching pricing depends on the size of your garden beds and the type of mulch, so every job is quoted individually, including supply and spreading. Email samhindmarsh@seqlandscaping.net or text 0432 404 881 to book.',
   },
   {
     question: 'What type of mulch is best for Brisbane gardens?',

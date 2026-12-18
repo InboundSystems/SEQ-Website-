@@ -12,7 +12,7 @@ import { workFor, workPhoto } from '@/data/workMedia';
 export const metadata: Metadata = {
   title: 'Hedge Trimming Brisbane',
   description:
-    'Expert hedge trimming and shaping across Brisbane Southside. Neat, precise results for all hedge varieties. Privacy screens, box hedges, feature hedges. Free quotes — text 0432 404 881.',
+    'Expert hedge trimming and shaping across Brisbane Southside. Neat, precise results for all hedge varieties. Privacy screens, box hedges, feature hedges. To book, email samhindmarsh@seqlandscaping.net or text 0432 404 881.',
 };
 
 const services = [
@@ -25,7 +25,7 @@ const services = [
 ];
 
 const steps = [
-  { title: 'Free Quote', description: 'Text Sam on 0432 404 881. We\'ll assess your hedges and confirm pricing — no surprises.' },
+  { title: 'Free Quote', description: 'Email samhindmarsh@seqlandscaping.net or text 0432 404 881. We\'ll assess your hedges and confirm pricing — no surprises.' },
   { title: 'We Come to You', description: 'Our team arrives fully equipped with professional hedge trimming tools and safety gear.' },
   { title: 'Precise Trimming', description: 'We trim, shape, and clean up your hedges to a precise, professional finish — every time.' },
   { title: 'Ongoing or One-Off', description: 'Set up a regular trimming schedule or book us whenever your hedges need attention.' },
@@ -37,7 +37,7 @@ const reasons = [
   'Precision trimming for all Brisbane hedge varieties',
   'Flexible scheduling — regular contracts or one-off visits',
   '5-star rated by Brisbane homeowners',
-  'Free, no-obligation quotes — text Sam on 0432 404 881',
+  'To book, email samhindmarsh@seqlandscaping.net or text 0432 404 881',
 ];
 
 const faqs = [
@@ -54,7 +54,7 @@ const faqs = [
   {
     question: 'How much does hedge trimming cost in Brisbane?',
     answer:
-      'Hedge trimming pricing depends on hedge length, height, and density, so every job is quoted individually. Text Sam on 0432 404 881 for a free, no-obligation quote.',
+      'Hedge trimming pricing depends on hedge length, height, and density, so every job is quoted individually. Email samhindmarsh@seqlandscaping.net or text 0432 404 881 to book.',
   },
 ];
 

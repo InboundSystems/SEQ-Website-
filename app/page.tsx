@@ -26,7 +26,7 @@ import { workItem } from '@/data/workMedia';
 export const metadata: Metadata = {
   title: 'Lawn Mowing & Garden Maintenance Brisbane | SEQ Landscaping and Garden Maintenance',
   description:
-    "Brisbane Southside's trusted lawn mowing and garden maintenance specialists. Servicing Tarragindi, Annerley, Moorooka, Fairfield, Salisbury & all South Brisbane suburbs. Free quotes — text Sam on 0432 404 881.",
+    "Brisbane Southside's trusted lawn mowing and garden maintenance specialists. Servicing Tarragindi, Annerley, Moorooka, Fairfield, Salisbury & all South Brisbane suburbs. To book, email samhindmarsh@seqlandscaping.net or text 0432 404 881.",
 };
 
 const services = [
@@ -116,7 +116,7 @@ const reasons = [
   {
     icon: MessageSquare,
     title: 'Free No-Obligation Quotes',
-    description: 'Text Sam and get a straight answer on price — no surprises.',
+    description: 'Email or text Sam and get a straight answer on price — no surprises.',
   },
   {
     icon: Star,
@@ -468,14 +468,14 @@ export default function HomePage() {
               <div className="rounded-2xl overflow-hidden shadow-sm border border-black/5">
                 {/* Replace src with actual embed URL from Google Maps → Share → Embed */}
                 <iframe
-                  src="https://www.google.com/maps?q=48+Downes+St+Tarragindi+QLD+4105&output=embed"
+                  src="https://www.google.com/maps?q=Tarragindi+QLD+4105&output=embed"
                   width="100%"
                   height="400"
                   style={{ border: 0 }}
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="SEQ Landscaping and Garden Maintenance location — 48 Downes St, Tarragindi QLD 4105"
+                  title="SEQ Landscaping and Garden Maintenance location — Tarragindi, Brisbane QLD 4105"
                 />
               </div>
 
@@ -494,7 +494,7 @@ export default function HomePage() {
                   <div className="flex items-start gap-3">
                     <MapPin size={18} className="mt-0.5 flex-shrink-0" style={{ color: '#C17F3E' }} />
                     <p className="text-sm" style={{ color: '#1A1A1A' }}>
-                      48 Downes St, Tarragindi QLD 4105
+                      Tarragindi, Brisbane QLD 4105
                     </p>
                   </div>
                   <div className="flex items-center gap-3">
@@ -530,7 +530,7 @@ export default function HomePage() {
                   className="inline-flex items-center px-7 py-3 rounded-full text-sm font-medium text-white transition-all hover:opacity-90"
                   style={{ backgroundColor: '#C17F3E' }}
                 >
-                  Get a Free Quote
+                  Make a Booking
                 </Link>
               </div>
             </div>
@@ -548,27 +548,34 @@ export default function HomePage() {
                 Ready to Transform Your Garden?
               </h2>
               <p className="text-base text-white/85 mb-8">
-                Get a free, no-obligation quote from Brisbane Southside&apos;s trusted landscaping specialists.
+                To make a booking, email or text Sam:
               </p>
-              <p className="text-3xl font-bold text-white mb-10">
-                <a href="sms:0432404881" className="hover:opacity-80 transition-opacity">
-                  📞 0432 404 881
-                </a>
-              </p>
+              <div className="text-xl sm:text-2xl font-bold text-white mb-10 space-y-2">
+                <p>
+                  <a href="mailto:samhindmarsh@seqlandscaping.net?subject=Booking%20request" className="hover:opacity-80 transition-opacity break-all">
+                    samhindmarsh@seqlandscaping.net
+                  </a>
+                </p>
+                <p>
+                  <a href="sms:0432404881" className="hover:opacity-80 transition-opacity">
+                    0432 404 881
+                  </a>
+                </p>
+              </div>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a
-                  href="sms:0432404881"
+                  href="mailto:samhindmarsh@seqlandscaping.net?subject=Booking%20request"
                   className="inline-flex items-center px-8 py-4 rounded-full text-base font-medium bg-white transition-all hover:opacity-90 hover:scale-105"
                   style={{ color: '#C17F3E' }}
                 >
-                  Text Sam Now
+                  Email Sam
                 </a>
-                <Link
-                  href="/contact"
+                <a
+                  href="sms:0432404881"
                   className="inline-flex items-center px-8 py-4 rounded-full text-base font-medium text-white border-2 border-white/70 hover:bg-white/10 transition-all"
                 >
-                  Send Us a Message
-                </Link>
+                  Text 0432 404 881
+                </a>
               </div>
             </div>
           </section>

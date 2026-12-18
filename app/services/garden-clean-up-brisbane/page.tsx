@@ -12,7 +12,7 @@ import { workFor, workPhoto } from '@/data/workMedia';
 export const metadata: Metadata = {
   title: 'Garden Clean Up Brisbane',
   description:
-    'One-off garden clean-ups for Brisbane homes. Overgrown gardens, pre-sale tidy-ups, new home clean-outs. Fast turnaround. Text Sam on 0432 404 881 for a free quote.',
+    'One-off garden clean-ups for Brisbane homes. Overgrown gardens, pre-sale tidy-ups, new home clean-outs. Fast turnaround. Email samhindmarsh@seqlandscaping.net or text 0432 404 881 to book.',
 };
 
 const included = [
@@ -57,7 +57,7 @@ const situations = [
 const steps = [
   {
     title: 'Free Quote',
-    description: 'Text Sam on 0432 404 881 or submit an enquiry. We\'ll assess the scope and confirm pricing before any work begins.',
+    description: 'Email samhindmarsh@seqlandscaping.net or text 0432 404 881. We\'ll assess the scope and confirm pricing before any work begins.',
   },
   {
     title: 'Scope Assessment',
@@ -79,14 +79,14 @@ const reasons = [
   'Fast turnaround — most garden clean-ups completed same day or same week',
   'Full green waste removal included — we take everything away',
   '5-star rated by Brisbane homeowners',
-  'Free, no-obligation quotes — text Sam on 0432 404 881',
+  'To book, email samhindmarsh@seqlandscaping.net or text 0432 404 881',
 ];
 
 const faqs = [
   {
     question: 'How much does a garden clean up cost in Brisbane?',
     answer:
-      'Garden clean-up costs vary based on garden size and the amount of overgrowth, so every job is quoted individually. We provide a free, no-obligation quote before any work begins — text Sam on 0432 404 881.',
+      'Garden clean-up costs vary based on garden size and the amount of overgrowth, so every job is quoted individually. We provide a free, no-obligation quote before any work begins — email samhindmarsh@seqlandscaping.net or text 0432 404 881.',
   },
   {
     question: 'Do you remove all garden waste after a clean up?',
@@ -96,7 +96,7 @@ const faqs = [
   {
     question: 'How quickly can you do a garden clean up in Brisbane?',
     answer:
-      'We offer fast turnaround on garden clean-ups across Brisbane Southside. Most residential clean-ups can be completed within the same week of enquiry — often sooner. Text Sam on 0432 404 881 to check availability for your suburb.',
+      'We offer fast turnaround on garden clean-ups across Brisbane Southside. Most residential clean-ups can be completed within the same week of enquiry — often sooner. Email samhindmarsh@seqlandscaping.net or text 0432 404 881 to check availability for your suburb.',
   },
 ];
 

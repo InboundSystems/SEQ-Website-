@@ -20,7 +20,7 @@ export async function generateMetadata({
   if (!suburb) return {};
   return {
     title: `Landscaping ${suburb.name} Brisbane`,
-    description: `SEQ Landscaping & Garden Maintenance services ${suburb.name} with lawn mowing, garden maintenance, tree trimming & more. Local Brisbane Southside experts. Free quotes — text 0432 404 881.`,
+    description: `SEQ Landscaping & Garden Maintenance services ${suburb.name} with lawn mowing, garden maintenance, tree trimming & more. Local Brisbane Southside experts. To book, email samhindmarsh@seqlandscaping.net or text 0432 404 881.`,
   };
 }
 
@@ -54,11 +54,11 @@ export default async function SuburbPage({
   const faqs = [
     {
       question: `Do you service ${suburb.name} for lawn mowing and garden maintenance?`,
-      answer: `Yes — ${suburb.name} is within our core Brisbane Southside service area. We regularly service homes and businesses in ${suburb.name} ${suburb.postcode}. Text Sam on 0432 404 881 to confirm availability.`,
+      answer: `Yes — ${suburb.name} is within our core Brisbane Southside service area. We regularly service homes and businesses in ${suburb.name} ${suburb.postcode}. Email samhindmarsh@seqlandscaping.net or text 0432 404 881 to confirm availability.`,
     },
     {
       question: `How much does lawn mowing cost in ${suburb.name}?`,
-      answer: `Every lawn in ${suburb.name} is different, so we quote each job individually based on size, condition and access. Text Sam on 0432 404 881 for a free, no-obligation quote.`,
+      answer: `Every lawn in ${suburb.name} is different, so we quote each job individually based on size, condition and access. Email samhindmarsh@seqlandscaping.net or text 0432 404 881 to book.`,
     },
     {
       question: `Do you offer regular garden maintenance contracts in ${suburb.name}?`,
@@ -260,20 +260,18 @@ export default async function SuburbPage({
               className="text-2xl font-bold text-white mb-3"
               style={{ fontFamily: 'var(--font-playfair), Georgia, serif' }}
             >
-              Get a Free Quote in {suburb.name}
+              Book in {suburb.name}
             </h2>
-            <p className="text-white mb-2 text-sm">
-              Ready to book lawn mowing or garden maintenance in {suburb.name}? Text Sam directly on{' '}
+            <p className="text-white mb-6 text-sm">
+              To make a booking in {suburb.name}, email{' '}
+              <a href="mailto:samhindmarsh@seqlandscaping.net?subject=Booking%20request" className="font-bold underline break-all">
+                samhindmarsh@seqlandscaping.net
+              </a>{' '}
+              or text{' '}
               <a href="sms:0432404881" className="font-bold underline">
                 0432 404 881
-              </a>{' '}
-              or send us a message below.
-            </p>
-            <p className="text-white mb-6 text-sm">
-              Email:{' '}
-              <a href="mailto:samhindmarsh@seqlandscaping.net" className="underline break-all">
-                samhindmarsh@seqlandscaping.net
               </a>
+              .
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
@@ -283,12 +281,12 @@ export default async function SuburbPage({
               >
                 Text 0432 404 881
               </a>
-              <Link
-                href="/contact"
+              <a
+                href="mailto:samhindmarsh@seqlandscaping.net?subject=Booking%20request"
                 className="inline-block px-8 py-3 rounded-full font-semibold text-sm border-2 border-white text-white transition-opacity hover:opacity-80"
               >
-                Send an Enquiry
-              </Link>
+                Email Sam
+              </a>
             </div>
           </section>
         </FadeIn>

@@ -163,13 +163,25 @@ export default async function BlogPostPage({
             <p className="font-semibold mb-3" style={{ color: '#1C3A2A' }}>
               Need help with your Brisbane garden?
             </p>
-            <a
-              href="sms:0432404881"
-              className="inline-block px-8 py-3 rounded-full font-semibold text-sm transition-opacity hover:opacity-90"
-              style={{ backgroundColor: '#1C3A2A', color: '#FDFAF5' }}
-            >
-              Text Sam on 0432 404 881
-            </a>
+            <p className="text-sm mb-5" style={{ color: '#6B6B6B' }}>
+              To make a booking, email samhindmarsh@seqlandscaping.net or text 0432 404 881.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-3 justify-center">
+              <a
+                href="mailto:samhindmarsh@seqlandscaping.net?subject=Booking%20request"
+                className="inline-block px-8 py-3 rounded-full font-semibold text-sm transition-opacity hover:opacity-90"
+                style={{ backgroundColor: '#1C3A2A', color: '#FDFAF5' }}
+              >
+                Email Sam
+              </a>
+              <a
+                href="sms:0432404881"
+                className="inline-block px-8 py-3 rounded-full font-semibold text-sm border-2 transition-opacity hover:opacity-80"
+                style={{ borderColor: '#1C3A2A', color: '#1C3A2A' }}
+              >
+                Text 0432 404 881
+              </a>
+            </div>
           </section>
 
           {/* Related posts */}
