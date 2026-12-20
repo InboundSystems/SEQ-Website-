@@ -22,6 +22,13 @@ const dir = '/images/work';
 
 export const workMedia: WorkMedia[] = [
   // Hedge trimming
+  { type: 'image', src: `${dir}/hedge-trimming-rendered-wall.jpg`, alt: 'Long hedge cut flat and level above a white rendered wall', category: 'Hedge Trimming', orientation: 'landscape' },
+  { type: 'image', src: `${dir}/hedge-trimming-pool-deck.jpg`, alt: 'Tall hedge wall trimmed beside a pool deck', category: 'Hedge Trimming', orientation: 'portrait' },
+  { type: 'image', src: `${dir}/hedge-shaping-after.jpg`, alt: 'Shrub clipped into a neat round shape in a garden bed', category: 'Hedge Trimming', orientation: 'portrait' },
+  { type: 'image', src: `${dir}/hedge-trimming-twin-blocks.jpg`, alt: 'Twin hedge blocks squared off along a garden bed', category: 'Hedge Trimming', orientation: 'landscape' },
+  { type: 'image', src: `${dir}/hedge-trimming-half-done.jpg`, alt: 'Hedge partway through a trim, showing the cut line', category: 'Hedge Trimming', orientation: 'portrait' },
+  { type: 'image', src: `${dir}/hedge-trimming-sandstone-wall.jpg`, alt: 'Long hedge trimmed above a sandstone retaining wall', category: 'Hedge Trimming', orientation: 'landscape' },
+  { type: 'image', src: `${dir}/shrub-shaping-gravel-bed.jpg`, alt: 'Rounded shrub shaped in a gravel bed beside a picket fence', category: 'Hedge Trimming', orientation: 'landscape' },
   { type: 'image', src: `${dir}/hedge-trimming-driveway-screen.jpg`, alt: 'Rounded hedge screen beside a driveway', category: 'Hedge Trimming', orientation: 'portrait' },
   { type: 'image', src: `${dir}/hedge-trimming-with-trailer.jpg`, alt: 'Long hedge freshly trimmed, with the trailer loaded on the lawn', category: 'Hedge Trimming', orientation: 'landscape' },
   { type: 'video', src: `${dir}/hedge-trimming-walkthrough.mp4`, poster: `${dir}/hedge-trimming-walkthrough-poster.jpg`, alt: 'Walkthrough of a tall hedge cut flat and square', category: 'Hedge Trimming', orientation: 'portrait' },
@@ -37,6 +44,7 @@ export const workMedia: WorkMedia[] = [
 
 
   // Garden maintenance
+  { type: 'image', src: `${dir}/front-garden-agaves.jpg`, alt: 'Front garden of agaves and young trees kept tidy on a new build', category: 'Garden Maintenance', orientation: 'landscape' },
   { type: 'image', src: `${dir}/hedge-and-garden-front-path.jpg`, alt: 'Front path garden bed and creeper wall kept neat', category: 'Garden Maintenance', orientation: 'portrait' },
   { type: 'image', src: `${dir}/front-garden-and-lawn.jpg`, alt: 'Front garden bed, path and lawn maintained', category: 'Garden Maintenance', orientation: 'portrait' },
   { type: 'image', src: `${dir}/garden-bed-timber-edging.jpg`, alt: 'Garden bed with new timber edging against gravel', category: 'Garden Maintenance', orientation: 'landscape' },
@@ -44,6 +52,11 @@ export const workMedia: WorkMedia[] = [
 
 
   // Lawn mowing
+  { type: 'image', src: `${dir}/lawn-mowing-fence-line.jpg`, alt: 'Side lawn mowed and edged along a timber fence', category: 'Lawn Mowing', orientation: 'portrait' },
+  { type: 'image', src: `${dir}/lawn-mowing-front-edges.jpg`, alt: 'Front lawn mowed with crisp edges along the driveway', category: 'Lawn Mowing', orientation: 'portrait' },
+  { type: 'image', src: `${dir}/lawn-mowing-hedge-path.jpg`, alt: 'Lawn mowed beside a hedge, clippings being cleared from the path', category: 'Lawn Mowing', orientation: 'portrait' },
+  { type: 'image', src: `${dir}/lawn-mowing-new-build-backyard.jpg`, alt: 'New-build backyard lawn mowed beside a row of lilly pillies', category: 'Lawn Mowing', orientation: 'landscape' },
+  { type: 'image', src: `${dir}/lawn-and-rounded-hedges.jpg`, alt: 'Lawn mowed in front of rounded hedges', category: 'Lawn Mowing', orientation: 'portrait' },
   { type: 'image', src: `${dir}/lawn-mowing-backyard-stripes.jpg`, alt: 'Backyard lawn freshly mowed with stripes, whipper snipper still on the grass', category: 'Lawn Mowing', orientation: 'portrait' },
   { type: 'video', src: `${dir}/lawn-mowing-moorooka.mp4`, poster: `${dir}/lawn-mowing-moorooka-poster.jpg`, alt: 'Walkthrough of a freshly mowed lawn and footpath in Moorooka', category: 'Lawn Mowing', orientation: 'portrait' },
   { type: 'image', src: `${dir}/lawn-mowing-backyard-shed.jpg`, alt: 'Mowed backyard lawn with tidy edges along the path', category: 'Lawn Mowing', orientation: 'landscape' },

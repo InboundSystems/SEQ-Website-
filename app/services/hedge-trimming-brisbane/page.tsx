@@ -3,6 +3,7 @@ import { CheckCircle2 } from 'lucide-react';
 import { ServicePageLayout } from '@/components/services/ServicePageLayout';
 import { ServiceAreaSection } from '@/components/services/ServiceAreaSection';
 import { FAQAccordion } from '@/components/services/FAQAccordion';
+import { BeforeAfterSlider } from '@/components/services/BeforeAfterSlider';
 import { ServiceSchema } from '@/components/seo/ServiceSchema';
 import { BreadcrumbSchema } from '@/components/seo/BreadcrumbSchema';
 import { FAQSchema } from '@/components/seo/FAQSchema';
@@ -135,6 +136,16 @@ export default function HedgeTrimmingPage() {
                 </li>
               ))}
             </ul>
+          </FadeIn>
+        </section>
+        <section className="py-10">
+          <FadeIn>
+            <h2 className="text-2xl sm:text-3xl font-bold mb-6" style={{ color: '#1C3A2A', fontFamily: 'var(--font-playfair), Georgia, serif' }}>Before and After</h2>
+            <BeforeAfterSlider
+              before={{ src: workPhoto('hedge-shaping-before'), alt: 'Overgrown shrub before trimming' }}
+              after={{ src: workPhoto('hedge-shaping-after'), alt: 'The same shrub clipped into a neat round shape' }}
+              caption="Drag the slider: an overgrown shrub reshaped into a tidy ball."
+            />
           </FadeIn>
         </section>
         <ServiceAreaSection serviceName="Hedge Trimming" bgColor="#F5F0E8" />
