@@ -142,7 +142,7 @@ export function Footer() {
       <div className="border-t border-white/10">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-white/50">
           <p>&copy; 2026 SEQ Landscaping &amp; Garden Maintenance. All rights reserved.</p>
-          <p>ABN: [ABN_PLACEHOLDER]</p>
+          <p>ABN: 64 743 172 440</p>
         </div>
       </div>
     </footer>
