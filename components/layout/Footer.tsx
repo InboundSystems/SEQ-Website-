@@ -41,16 +41,19 @@ export function Footer() {
               Brisbane Southside&apos;s trusted landscaping &amp; garden maintenance specialists.
             </p>
             <div className="flex gap-4 pt-2">
-              {/* Social icon placeholders */}
               <a
-                href="#"
+                href="https://www.facebook.com/SEQLandscapingandGM/"
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label="Facebook"
                 className="w-9 h-9 rounded-full flex items-center justify-center border border-white/20 hover:border-[#C17F3E] hover:text-[#C17F3E] transition-colors"
               >
                 <Facebook size={16} />
               </a>
               <a
-                href="#"
+                href="https://www.instagram.com/seq_landscaping/"
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label="Instagram"
                 className="w-9 h-9 rounded-full flex items-center justify-center border border-white/20 hover:border-[#C17F3E] hover:text-[#C17F3E] transition-colors"
               >

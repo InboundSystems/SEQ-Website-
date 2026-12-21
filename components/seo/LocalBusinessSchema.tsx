@@ -29,7 +29,11 @@ export function LocalBusinessSchema() {
     ],
     priceRange: "$$",
     areaServed: "Brisbane Southside, Greater Brisbane, Logan, Ipswich",
-    sameAs: ["https://maps.app.goo.gl/BSSjyixBSvPesEku5"],
+    sameAs: [
+      "https://maps.app.goo.gl/BSSjyixBSvPesEku5",
+      "https://www.facebook.com/SEQLandscapingandGM/",
+      "https://www.instagram.com/seq_landscaping/",
+    ],
   };
 
   return (
