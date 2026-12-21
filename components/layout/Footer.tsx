@@ -125,8 +125,9 @@ export function Footer() {
               <li className="flex items-start gap-3 text-sm text-white/80">
                 <Clock size={16} className="mt-0.5 flex-shrink-0" style={{ color: '#C17F3E' }} />
                 <div>
-                  <p>Mon–Fri 7am–6pm</p>
-                  <p>Sat 7am–3pm</p>
+                  <p>Mon–Fri 8am–9pm</p>
+                  <p>Sat 8am–7pm</p>
+                  <p>Sun 8am–5pm</p>
                 </div>
               </li>
             </ul>

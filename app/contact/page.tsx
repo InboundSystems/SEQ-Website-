@@ -82,7 +82,7 @@ export default function ContactPage() {
                     <Clock size={18} className="mt-0.5 flex-shrink-0" style={{ color: '#C17F3E' }} />
                     <div className="min-w-0">
                       <p className="text-xs font-semibold uppercase tracking-wide mb-0.5" style={{ color: '#6B6B6B' }}>Hours</p>
-                      <p className="text-sm" style={{ color: '#1A1A1A' }}>Monday – Saturday, 7am – 5pm</p>
+                      <p className="text-sm" style={{ color: '#1A1A1A' }}>Mon–Fri 8am–9pm<br />Sat 8am–7pm<br />Sun 8am–5pm</p>
                     </div>
                   </li>
                 </ul>
